@@ -11,6 +11,7 @@
 
 // output is sum so far
 // take all the final results and scan those with the last block
+// do a scan on the blocks
 
 #include <iostream>
 using namespace std;

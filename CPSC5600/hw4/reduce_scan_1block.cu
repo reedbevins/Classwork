@@ -14,6 +14,9 @@
 // do a scan on the blocks
 
 #include <iostream>
+#include <fcntl.h>
+#include <sys/file.h>
+#include <unistd.h>
 using namespace std;
 
 const int MAX_BLOCK_SIZE = 1024;
@@ -26,7 +29,7 @@ __global__ void scan(float *data) {
 	for (int stride = 1; stride < blockDim.x; stride *= 2) {
 		
 		__syncthreads();  // cannot be inside the if-block 'cuz everyone has to call it!
-		int addend = 0;
+		float addend = 0.0f;
 		if (stride <= index)
 			addend = local[index - stride];
 
@@ -34,6 +37,41 @@ __global__ void scan(float *data) {
 		local[index] += addend;
 	}
 	data[gindex] = local[index];
+}
+
+__global__ void scanTier2(float *data, float *prefix, int n) {
+	__shared__ float local[MAX_BLOCK_SIZE];
+	int index = threadIdx.x;
+	int blocks = (n + MAX_BLOCK_SIZE - 1) / MAX_BLOCK_SIZE;
+
+	if(index < blocks){
+		int gindex = (index + 1) * MAX_BLOCK_SIZE - 1;
+        if (gindex >= n) gindex = n - 1;
+		local[index] = data[gindex];
+	} else {
+		local[index] = 0.0f;
+	}
+	for (int stride = 1; stride < blockDim.x; stride *= 2) {
+		
+		__syncthreads();
+		float addend = 0.0f;
+		if (stride <= index)
+			addend = local[index - stride];
+
+		__syncthreads();
+		local[index] += addend;
+	}
+	prefix[index] = local[index];
+}
+
+__global__ void scanPrefix(float *data, float *prefix, int n) {
+	int gindex = threadIdx.x + blockIdx.x * blockDim.x;
+	int index = blockIdx.x - 1;
+
+	if(gindex >= n) return;
+
+	if (blockIdx.x > 0)
+		data[gindex] += prefix[index];
 }
 
 void fillArray(float *data, int n, int sz) {
@@ -54,17 +92,36 @@ void printArray(float *data, int n, string title, int m=5) {
 }
 
 int main(void) {
+	int fd = open("/home/fac/lundeenk/gpu.lock", O_RDONLY);
+    if (fd == -1 || flock(fd, LOCK_EX|LOCK_NB) == -1) {
+        std::cout << "GPU is locked by another student--try again shortly" << std::endl;
+        return EXIT_FAILURE;
+    }
 	int n;
 	float *data;
 	int threads = MAX_BLOCK_SIZE;
 	cout << "How many data elements? ";
 	cin >> n;
-	cudaMallocManaged(&data, threads * sizeof(*data));
-	fillArray(data, n, threads);
+
+	float *prefix;
+	int size = threads * sizeof(float);
+	cudaMalloc((void **) &prefix, size);
+
+	int blocks = (n + threads - 1) / threads;
+	int paddedSize = blocks * threads;
+
+	cudaMallocManaged(&data, paddedSize * sizeof(float));
+	fillArray(data, n, paddedSize);
 	printArray(data, n, "Before");
-	scan<<<(n + threads-1) / threads, threads>>>(data);
+	scan<<<blocks, threads>>>(data);
+	cudaDeviceSynchronize();
+	scanTier2<<<1, threads>>>(data, prefix, n);
+	cudaDeviceSynchronize();
+	scanPrefix<<<blocks, threads>>>(data, prefix, n);
 	cudaDeviceSynchronize();
 	printArray(data, n, "Scan");
 	cudaFree(data);
-	return 0;
+	cudaFree(prefix);
+	close(fd);  // release the lock at the end of main
+    return 0;
 }

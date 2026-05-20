@@ -1,0 +1,78 @@
+template <typename ElemType, typename TallyType=ElemType, typename OutputType=TallyType>
+class GeneralScan {
+public:
+	typedef std::vector<ElemType> RawData;
+	typedef std::vector<TallyType> TallyData;
+	typedef std::vector<OutputType> OutputData;
+
+	const int N_THREADS = 16;
+
+	GeneralScan(const RawData *raw) : reduced(false), n(raw->size()), data(raw), height(ceil(log2(n))) {
+		if (1<<height != n)
+			throw std::invalid_argument("data size must be power of 2 for now");
+		interior = new TallyData(n - 1);
+	}
+	virtual ~GeneralScan() { delete interior; }
+
+	TallyType getReduction() {
+		reduced = reduced || reduce(ROOT);
+		return value(ROOT);
+	}
+	void getScan(OutputData *output) {
+		reduced = reduced || reduce(ROOT);
+		scan(ROOT, init(), output);
+	}
+
+protected:
+	virtual TallyType init() = 0;
+	virtual TallyType prepare(ElemType datum) = 0;
+	virtual TallyType combine(TallyType left, TallyType right) = 0;
+	virtual OutputType gen(TallyType tally) = 0;
+
+private:
+	const int ROOT = 0;
+	bool reduced;
+	int n;
+	const RawData *data;
+	TallyData *interior;
+	int height;
+
+	int size()       { return (n-1) + n; }
+	int left(int i)  { return i*2+1; }
+	int right(int i) { return left(i)+1; }
+	bool isLeaf(int i) { return right(i) >= size(); }
+	TallyType value(int i) {
+		return i < n-1 ? interior->at(i) : prepare(data->at(i - (n-1)));
+	}
+
+	bool reduce(int i) {
+		if (!isLeaf(i)) {
+			if (i < N_THREADS-2) {
+				auto handle = std::async(std::launch::async, &GeneralScan::reduce, this, left(i));
+				reduce(right(i));
+				handle.wait();
+			} else {
+				reduce(left(i));
+				reduce(right(i));
+			}
+			interior->at(i) = combine(value(left(i)), value(right(i)));
+		}
+		return true;
+	}
+
+	void scan(int i, TallyType tallyPrior, OutputData *output) {
+		if (isLeaf(i)) {
+			output->at(i - (n-1)) = gen(combine(tallyPrior, value(i)));
+		} else {
+			if (i < N_THREADS-2) {
+				auto handle = std::async(std::launch::async, &GeneralScan::scan,
+									this, left(i), tallyPrior, output);
+				scan(right(i), combine(tallyPrior, value(left(i))), output);
+				handle.wait();
+			} else {
+				scan(left(i), tallyPrior, output);
+				scan(right(i), combine(tallyPrior, value(left(i))), output);
+			}
+		}
+	}
+};

@@ -1,0 +1,15 @@
+C:\repo\Classwork\Testing\HW2\TriangleType-CSharp-StartingCode-NUnit tests\Cs_TriangleType_Code\bin\Debug\net6.0\TriangleType_Code.exe
+C:\repo\Classwork\Testing\HW2\TriangleType-CSharp-StartingCode-NUnit tests\Cs_TriangleType_Code\bin\Debug\net6.0\TriangleType_Code.deps.json
+C:\repo\Classwork\Testing\HW2\TriangleType-CSharp-StartingCode-NUnit tests\Cs_TriangleType_Code\bin\Debug\net6.0\TriangleType_Code.runtimeconfig.json
+C:\repo\Classwork\Testing\HW2\TriangleType-CSharp-StartingCode-NUnit tests\Cs_TriangleType_Code\bin\Debug\net6.0\TriangleType_Code.dll
+C:\repo\Classwork\Testing\HW2\TriangleType-CSharp-StartingCode-NUnit tests\Cs_TriangleType_Code\bin\Debug\net6.0\TriangleType_Code.pdb
+C:\repo\Classwork\Testing\HW2\TriangleType-CSharp-StartingCode-NUnit tests\Cs_TriangleType_Code\obj\Debug\net6.0\TriangleType_Code.GeneratedMSBuildEditorConfig.editorconfig
+C:\repo\Classwork\Testing\HW2\TriangleType-CSharp-StartingCode-NUnit tests\Cs_TriangleType_Code\obj\Debug\net6.0\TriangleType_Code.AssemblyInfoInputs.cache
+C:\repo\Classwork\Testing\HW2\TriangleType-CSharp-StartingCode-NUnit tests\Cs_TriangleType_Code\obj\Debug\net6.0\TriangleType_Code.AssemblyInfo.cs
+C:\repo\Classwork\Testing\HW2\TriangleType-CSharp-StartingCode-NUnit tests\Cs_TriangleType_Code\obj\Debug\net6.0\TriangleType_Code.csproj.CoreCompileInputs.cache
+C:\repo\Classwork\Testing\HW2\TriangleType-CSharp-StartingCode-NUnit tests\Cs_TriangleType_Code\obj\Debug\net6.0\TriangleType_Code.sourcelink.json
+C:\repo\Classwork\Testing\HW2\TriangleType-CSharp-StartingCode-NUnit tests\Cs_TriangleType_Code\obj\Debug\net6.0\TriangleType_Code.dll
+C:\repo\Classwork\Testing\HW2\TriangleType-CSharp-StartingCode-NUnit tests\Cs_TriangleType_Code\obj\Debug\net6.0\refint\TriangleType_Code.dll
+C:\repo\Classwork\Testing\HW2\TriangleType-CSharp-StartingCode-NUnit tests\Cs_TriangleType_Code\obj\Debug\net6.0\TriangleType_Code.pdb
+C:\repo\Classwork\Testing\HW2\TriangleType-CSharp-StartingCode-NUnit tests\Cs_TriangleType_Code\obj\Debug\net6.0\TriangleType_Code.genruntimeconfig.cache
+C:\repo\Classwork\Testing\HW2\TriangleType-CSharp-StartingCode-NUnit tests\Cs_TriangleType_Code\obj\Debug\net6.0\ref\TriangleType_Code.dll

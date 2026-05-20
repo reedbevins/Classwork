@@ -1,0 +1,135 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\repo\\Classwork\\Testing\\TW3-Mock-C#\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2E8A65F0-DC99-4A63-8836-83B8B679AECF}|Nunit_TirePressure_Tests\\Nunit_TirePressure_Tests.csproj|c:\\repo\\classwork\\testing\\tw3-mock-c#\\nunit_tirepressure_tests\\tirepressure_unittests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E8A65F0-DC99-4A63-8836-83B8B679AECF}|Nunit_TirePressure_Tests\\Nunit_TirePressure_Tests.csproj|solutionrelative:nunit_tirepressure_tests\\tirepressure_unittests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4B48C8-3C09-4FDF-86A8-09BAEB7E24FF}|Cs_TirePressure_Code\\Cs_TirePressure_Code.csproj|c:\\repo\\classwork\\testing\\tw3-mock-c#\\cs_tirepressure_code\\alarm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C4B48C8-3C09-4FDF-86A8-09BAEB7E24FF}|Cs_TirePressure_Code\\Cs_TirePressure_Code.csproj|solutionrelative:cs_tirepressure_code\\alarm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4B48C8-3C09-4FDF-86A8-09BAEB7E24FF}|Cs_TirePressure_Code\\Cs_TirePressure_Code.csproj|c:\\repo\\classwork\\testing\\tw3-mock-c#\\cs_tirepressure_code\\sensor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C4B48C8-3C09-4FDF-86A8-09BAEB7E24FF}|Cs_TirePressure_Code\\Cs_TirePressure_Code.csproj|solutionrelative:cs_tirepressure_code\\sensor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 17,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:138:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:139:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:140:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:141:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:143:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:137:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:138:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Sensor.cs",
+              "DocumentMoniker": "C:\\repo\\Classwork\\Testing\\TW3-Mock-C#\\Cs_TirePressure_Code\\Sensor.cs",
+              "RelativeDocumentMoniker": "Cs_TirePressure_Code\\Sensor.cs",
+              "ToolTip": "C:\\repo\\Classwork\\Testing\\TW3-Mock-C#\\Cs_TirePressure_Code\\Sensor.cs",
+              "RelativeToolTip": "Cs_TirePressure_Code\\Sensor.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwA4AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T23:26:40.954Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TirePressure_UnitTests.cs",
+              "DocumentMoniker": "C:\\repo\\Classwork\\Testing\\TW3-Mock-C#\\Nunit_TirePressure_Tests\\TirePressure_UnitTests.cs",
+              "RelativeDocumentMoniker": "Nunit_TirePressure_Tests\\TirePressure_UnitTests.cs",
+              "ToolTip": "C:\\repo\\Classwork\\Testing\\TW3-Mock-C#\\Nunit_TirePressure_Tests\\TirePressure_UnitTests.cs",
+              "RelativeToolTip": "Nunit_TirePressure_Tests\\TirePressure_UnitTests.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAA5wCgAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T23:11:45.426Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Alarm.cs",
+              "DocumentMoniker": "C:\\repo\\Classwork\\Testing\\TW3-Mock-C#\\Cs_TirePressure_Code\\Alarm.cs",
+              "RelativeDocumentMoniker": "Cs_TirePressure_Code\\Alarm.cs",
+              "ToolTip": "C:\\repo\\Classwork\\Testing\\TW3-Mock-C#\\Cs_TirePressure_Code\\Alarm.cs",
+              "RelativeToolTip": "Cs_TirePressure_Code\\Alarm.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T23:11:40.315Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

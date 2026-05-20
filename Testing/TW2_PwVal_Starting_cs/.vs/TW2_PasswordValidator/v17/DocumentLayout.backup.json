@@ -1,0 +1,135 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\repo\\Classwork\\Testing\\TW2_PwVal_Starting_cs\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0A371E55-335A-42CC-913B-B61D0A9D886D}|test\\PasswordValidator_UnitTests.csproj|c:\\repo\\classwork\\testing\\tw2_pwval_starting_cs\\test\\passwordvalidator_unittests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A371E55-335A-42CC-913B-B61D0A9D886D}|test\\PasswordValidator_UnitTests.csproj|solutionrelative:test\\passwordvalidator_unittests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{869BD830-D572-473B-94FC-02A32B740DEE}|source\\PasswordValidator.csproj|c:\\repo\\classwork\\testing\\tw2_pwval_starting_cs\\source\\passwordvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{869BD830-D572-473B-94FC-02A32B740DEE}|source\\PasswordValidator.csproj|solutionrelative:source\\passwordvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{869BD830-D572-473B-94FC-02A32B740DEE}|source\\PasswordValidator.csproj|c:\\repo\\classwork\\testing\\tw2_pwval_starting_cs\\source\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{869BD830-D572-473B-94FC-02A32B740DEE}|source\\PasswordValidator.csproj|solutionrelative:source\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 18,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:138:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:139:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:140:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:141:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:143:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:137:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:138:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\repo\\Classwork\\Testing\\TW2_PwVal_Starting_cs\\source\\Program.cs",
+              "RelativeDocumentMoniker": "source\\Program.cs",
+              "ToolTip": "C:\\repo\\Classwork\\Testing\\TW2_PwVal_Starting_cs\\source\\Program.cs",
+              "RelativeToolTip": "source\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T23:54:52.175Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PasswordValidator.cs",
+              "DocumentMoniker": "C:\\repo\\Classwork\\Testing\\TW2_PwVal_Starting_cs\\source\\PasswordValidator.cs",
+              "RelativeDocumentMoniker": "source\\PasswordValidator.cs",
+              "ToolTip": "C:\\repo\\Classwork\\Testing\\TW2_PwVal_Starting_cs\\source\\PasswordValidator.cs",
+              "RelativeToolTip": "source\\PasswordValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T23:54:50.673Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PasswordValidator_UnitTests.cs",
+              "DocumentMoniker": "C:\\repo\\Classwork\\Testing\\TW2_PwVal_Starting_cs\\test\\PasswordValidator_UnitTests.cs",
+              "RelativeDocumentMoniker": "test\\PasswordValidator_UnitTests.cs",
+              "ToolTip": "C:\\repo\\Classwork\\Testing\\TW2_PwVal_Starting_cs\\test\\PasswordValidator_UnitTests.cs",
+              "RelativeToolTip": "test\\PasswordValidator_UnitTests.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAowBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-02T20:51:55.552Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

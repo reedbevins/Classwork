@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "21rc43kc0/4=",
+  "success": true,
+  "projectFilePath": "C:\\repo\\Classwork\\Testing\\HW2\\TriangleType-CSharp-StartingCode-NUnit tests\\Cs_TriangleType_Code\\TriangleType_Code.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\reedb\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\6.0.36\\microsoft.windowsdesktop.app.ref.6.0.36.nupkg.sha512",
+    "C:\\Users\\reedb\\.nuget\\packages\\microsoft.netcore.app.ref\\6.0.36\\microsoft.netcore.app.ref.6.0.36.nupkg.sha512",
+    "C:\\Users\\reedb\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\6.0.36\\microsoft.aspnetcore.app.ref.6.0.36.nupkg.sha512",
+    "C:\\Users\\reedb\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\6.0.36\\microsoft.netcore.app.host.win-x64.6.0.36.nupkg.sha512"
+  ],
+  "logs": []
+}

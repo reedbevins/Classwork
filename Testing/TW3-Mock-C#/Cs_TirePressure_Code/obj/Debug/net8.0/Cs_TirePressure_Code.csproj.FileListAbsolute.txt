@@ -1,0 +1,15 @@
+C:\repo\Classwork\Testing\TW3-Mock-C#-StartingCode\Cs_TirePressure_Code\bin\Debug\net8.0\Cs_TirePressure_Code.exe
+C:\repo\Classwork\Testing\TW3-Mock-C#-StartingCode\Cs_TirePressure_Code\bin\Debug\net8.0\Cs_TirePressure_Code.deps.json
+C:\repo\Classwork\Testing\TW3-Mock-C#-StartingCode\Cs_TirePressure_Code\bin\Debug\net8.0\Cs_TirePressure_Code.runtimeconfig.json
+C:\repo\Classwork\Testing\TW3-Mock-C#-StartingCode\Cs_TirePressure_Code\bin\Debug\net8.0\Cs_TirePressure_Code.dll
+C:\repo\Classwork\Testing\TW3-Mock-C#-StartingCode\Cs_TirePressure_Code\bin\Debug\net8.0\Cs_TirePressure_Code.pdb
+C:\repo\Classwork\Testing\TW3-Mock-C#-StartingCode\Cs_TirePressure_Code\obj\Debug\net8.0\Cs_TirePressure_Code.GeneratedMSBuildEditorConfig.editorconfig
+C:\repo\Classwork\Testing\TW3-Mock-C#-StartingCode\Cs_TirePressure_Code\obj\Debug\net8.0\Cs_TirePressure_Code.AssemblyInfoInputs.cache
+C:\repo\Classwork\Testing\TW3-Mock-C#-StartingCode\Cs_TirePressure_Code\obj\Debug\net8.0\Cs_TirePressure_Code.AssemblyInfo.cs
+C:\repo\Classwork\Testing\TW3-Mock-C#-StartingCode\Cs_TirePressure_Code\obj\Debug\net8.0\Cs_TirePressure_Code.csproj.CoreCompileInputs.cache
+C:\repo\Classwork\Testing\TW3-Mock-C#-StartingCode\Cs_TirePressure_Code\obj\Debug\net8.0\Cs_TirePressure_Code.sourcelink.json
+C:\repo\Classwork\Testing\TW3-Mock-C#-StartingCode\Cs_TirePressure_Code\obj\Debug\net8.0\Cs_TirePressure_Code.dll
+C:\repo\Classwork\Testing\TW3-Mock-C#-StartingCode\Cs_TirePressure_Code\obj\Debug\net8.0\refint\Cs_TirePressure_Code.dll
+C:\repo\Classwork\Testing\TW3-Mock-C#-StartingCode\Cs_TirePressure_Code\obj\Debug\net8.0\Cs_TirePressure_Code.pdb
+C:\repo\Classwork\Testing\TW3-Mock-C#-StartingCode\Cs_TirePressure_Code\obj\Debug\net8.0\Cs_TirePressure_Code.genruntimeconfig.cache
+C:\repo\Classwork\Testing\TW3-Mock-C#-StartingCode\Cs_TirePressure_Code\obj\Debug\net8.0\ref\Cs_TirePressure_Code.dll

@@ -1,0 +1,66 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\repo\\Classwork\\Testing\\HW5-Cpp-MemoryLeak-start\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AB1518E5-668A-4D9B-9385-3D3985DE27A2}|Cpp-LinkedList-Sample.vcxproj|C:\\repo\\Classwork\\Testing\\HW5-Cpp-MemoryLeak-start\\Node.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{AB1518E5-668A-4D9B-9385-3D3985DE27A2}|Cpp-LinkedList-Sample.vcxproj|solutionrelative:Node.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB1518E5-668A-4D9B-9385-3D3985DE27A2}|Cpp-LinkedList-Sample.vcxproj|C:\\repo\\Classwork\\Testing\\HW5-Cpp-MemoryLeak-start\\Cpp-LinkedList-Sample.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{AB1518E5-668A-4D9B-9385-3D3985DE27A2}|Cpp-LinkedList-Sample.vcxproj|solutionrelative:Cpp-LinkedList-Sample.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:3:0:{dcc4ea97-1c0c-482b-b205-e541c0df9728}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Node.cpp",
+              "DocumentMoniker": "C:\\repo\\Classwork\\Testing\\HW5-Cpp-MemoryLeak-start\\Node.cpp",
+              "RelativeDocumentMoniker": "Node.cpp",
+              "ToolTip": "C:\\repo\\Classwork\\Testing\\HW5-Cpp-MemoryLeak-start\\Node.cpp",
+              "RelativeToolTip": "Node.cpp",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAADcAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-25T05:23:21.057Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Cpp-LinkedList-Sample.cpp",
+              "DocumentMoniker": "C:\\repo\\Classwork\\Testing\\HW5-Cpp-MemoryLeak-start\\Cpp-LinkedList-Sample.cpp",
+              "RelativeDocumentMoniker": "Cpp-LinkedList-Sample.cpp",
+              "ToolTip": "C:\\repo\\Classwork\\Testing\\HW5-Cpp-MemoryLeak-start\\Cpp-LinkedList-Sample.cpp",
+              "RelativeToolTip": "Cpp-LinkedList-Sample.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-25T05:23:20.19Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
